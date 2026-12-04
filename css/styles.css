@@ -427,7 +427,7 @@ a:hover { color: var(--color-sandstone-dark); }
 .resource h3:not(:has(a)) { color: var(--color-forest); }
 .resource-summary { margin: 0 0 1rem; }
 /* Secondary links sit above the card-wide heading link */
-.resource-summary a, .resource-extra { position: relative; z-index: 1; }
+.resource-summary a { position: relative; z-index: 1; }
 
 /* ---------- Talks ---------- */
 
