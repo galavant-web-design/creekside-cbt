@@ -424,6 +424,10 @@ a:hover { color: var(--color-sandstone-dark); }
 .resource h3 a::after { content: ""; position: absolute; inset: 0; }
 .resource:hover h3 a { color: var(--color-sandstone-dark); }
 .resource-meta { margin: 0; font-size: 0.95rem; color: var(--color-muted); }
+.resource h3:not(:has(a)) { color: var(--color-forest); }
+.resource-summary { margin: 0 0 1rem; }
+/* Secondary links sit above the card-wide heading link */
+.resource-summary a, .resource-extra { position: relative; z-index: 1; }
 
 /* ---------- Podcasts ---------- */
 
